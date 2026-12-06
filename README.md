@@ -42,7 +42,7 @@ When a real player retires during your save, the plugin turns him into a 15–16
 
 About 30 seconds after the game starts, the plugin checks this repository's latest release. If there is a newer version, it downloads it and replaces the plugin file; the new file is used from the next launch, and the old one is kept as `FM27REVIVE.dll.bak`.
 
-- The update is applied only if the developer's signature is valid, the file hash matches the signed value, and your current game version is listed as verified for that release.
+- The update is applied only if the developer's signature is valid, the file hash matches the signed value, and your current game version is listed as verified for that release (Steam installs receive releases marked for Steam).
 - Nothing personal is sent; it only downloads two files.
 - To turn it off, create an empty file named `no_auto_update.txt` in the `BepInEx` folder.
 
@@ -90,7 +90,7 @@ Football Manager 27(macOS, Apple 실리콘)용 BepInEx 플러그인입니다. �
 
 ### 자동 업데이트
 게임을 켠 뒤 약 30초 뒤에 이 저장소의 최신 릴리스를 확인하고, 새 버전이 있으면 받아서 플러그인 파일을 바꿉니다. 바뀐 파일은 다음 실행부터 쓰이고, 이전 파일은 `FM27REVIVE.dll.bak`으로 남습니다.
-- 개발자의 서명이 맞고, 파일 해시가 같고, 지금 게임 버전이 그 릴리스에서 확인된 버전일 때만 바꿉니다.
+- 개발자의 서명이 맞고, 파일 해시가 같고, 지금 게임 버전이 그 릴리스에서 확인된 버전일 때만 바꿉니다(스팀판은 스팀 대상으로 올린 릴리스면 받습니다).
 - 보내는 개인 정보는 없고 파일 두 개를 받기만 합니다.
 - 끄려면 `BepInEx` 폴더에 `no_auto_update.txt` 빈 파일을 만드세요.
 
